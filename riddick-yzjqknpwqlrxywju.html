@@ -210,7 +210,7 @@ ul li.iplib-note { grid-column: 1 / -1; background: none; border: 0; padding: 0 
   </section>
 
   <section class="rd-sec" id="tasks">
-    <div class="rd-sec-head"><div><h2>Open Tasks</h2><p>Mike Riddick</p></div></div>
+    <div class="rd-sec-head"><div><h2>Open Tasks</h2><p>Leadership · Mike Riddick</p></div></div>
     <div class="rd-tablewrap">
       <table class="rd-table">
         <thead><tr><th><span class="rd-sr">Done</span></th><th>Task</th><th>Due</th><th class="hide-narrow">From</th><th class="act"><span class="rd-sr">Edit</span></th></tr></thead>
@@ -489,6 +489,7 @@ dash.draw('roles-body', (tb) => {
 
 /* open tasks for Riddick team members, grouped by owner */
 const STATUSES_T = ['Open', 'Ongoing', 'Confirm'];
+/* client view shows only the leadership's own open tasks */
 const TASK_OWNERS = ['Mike'];
 async function setDone(id, done) {
   const prev = S.checks[id];
