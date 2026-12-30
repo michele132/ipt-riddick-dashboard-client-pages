@@ -224,7 +224,7 @@ ul li.iplib-note { grid-column: 1 / -1; background: none; border: 0; padding: 0 
     <div class="rd-sec-head"><div><h2>Recruiting</h2><p>Roles IPT is recruiting for</p></div></div>
     <div class="rd-tablewrap">
       <table class="rd-table">
-        <thead><tr><th>Role</th><th>Stage</th><th>Hire</th><th>Notes</th><th class="hide-narrow">As of</th></tr></thead>
+        <thead><tr><th>Role</th><th>Stage</th><th>Hire</th><th class="hide-narrow">As of</th></tr></thead>
         <tbody data-draw="roles-body"></tbody>
       </table>
     </div>
@@ -482,7 +482,7 @@ dash.draw('roles-body', (tb) => {
     const st = el('td'); st.appendChild(el('span', 'rd-stage' + (cls ? ' ' + cls : ''), label));
     const hire = el('td', 'nowrap', r.hire || '—');
     if (r.hire && r.start) hire.append(el('div', 'rd-origin', 'Started ' + fmtDay(r.start)));
-    tr.append(el('td', null, r.role), st, hire, el('td', null, r.latest || ''), el('td', 'nowrap hide-narrow', fmtDay(r.updated)));
+    tr.append(el('td', null, r.role), st, hire, el('td', 'nowrap hide-narrow', fmtDay(r.updated)));
     tb.appendChild(tr);
   }
 });
